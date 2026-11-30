@@ -1,5 +1,5 @@
 {
- "version": 1079450,
+ "version": 1079500,
  "items": {
   "card_episode_011ami0563_jp.gtx.unity3d": {
    "hash": "c04fd8934e589628741ad21bcadca4fa573eb41f",
@@ -7,8 +7,8 @@
    "text": ""
   },
   "cd_jp.gtx.unity3d": {
-   "hash": "ee5716fa5893130a1a74a768c7131d362b141b67",
-   "size": 4474372,
+   "hash": "500278b5a39d3de07ad295b6adb836d4b2ee9427",
+   "size": 4474373,
    "text": "f1c7bb68e756459b7ae6146cd1aa5e311e68cc2272e0c23c116afe086950a738"
   },
   "card_episode_002chi0703_jp.gtx.unity3d": {
@@ -17,9 +17,9 @@
    "text": ""
   },
   "cm_jp.gtx.unity3d": {
-   "hash": "acf5d70d5588d582beadf70cd59efbf8dd8d0661",
-   "size": 2846833,
-   "text": "be14840e785c4acb0b229bc6104be95b6ccb9cc166b5f402b69409b89a2d037b"
+   "hash": "506365d3d8ec53dee90341d5a2a8c46ea56ee3f0",
+   "size": 2863209,
+   "text": "03f623d6ceaea12f86f714e9a047cc844e746752ab1d1a8cfae0038d05dc017a"
   },
   "event_0442_story_001har_jp.gtx.unity3d": {
    "hash": "5b08743d3d35ce9a24c7235c111745bbf102bb84",
@@ -102,14 +102,14 @@
    "text": ""
   },
   "st_jp.gtx.unity3d": {
-   "hash": "f6d9e66416898682292201b792723af5143da982",
-   "size": 132965,
+   "hash": "2a1bb7353cb8b0411fdbc5a3c2eb643664b002d7",
+   "size": 132968,
    "text": "ff835410e4a6095749fda74fe3e2c448f413c0e7de4cab432f648503f4f327c7"
   },
   "md_jp.gtx.unity3d": {
-   "hash": "a60e4dea22ca255951cd1b1abfeafac2c6b3036c",
-   "size": 13386312,
-   "text": "1226e8bf40552f91e7e0f77bb94e74d035d5632c6eaa922937662f2d7ca0a3cf"
+   "hash": "def1364c9d794d18982fccad29b14fea1d3463da",
+   "size": 13424954,
+   "text": "8656a8b8c112152628c15692525df62567ec15414470f1a90522f09e8a1a9484"
   },
   "card_blst_043nor0614_jp.gtx.unity3d": {
    "hash": "9d4c9efb377f404a1c33afc8c104cfc72559001b",
@@ -117,9 +117,9 @@
    "text": ""
   },
   "mb_jp.gtx.unity3d": {
-   "hash": "5e48a4189500ff3cf5c18e9db98e68c48a8eb575",
-   "size": 3837858,
-   "text": "9b236e9486f980fdc79fb4d4845aef4419e1af25ed787285520e1fff12a00836"
+   "hash": "edb76de4bb6937bfa38abd6a1fa41c25da9dd253",
+   "size": 3848386,
+   "text": "1c1b75da123abb6ca216a183a7195cd30298b447b3d17d43f9b97435a3050428"
   },
   "card_blst_001har0674_jp.gtx.unity3d": {
    "hash": "1055e08e7736c32f7c3fbbfb1488948935b5c1f5",
