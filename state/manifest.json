@@ -1,5 +1,5 @@
 {
- "version": 1079850,
+ "version": 1079860,
  "items": {
   "card_episode_011ami0563_jp.gtx.unity3d": {
    "hash": "c04fd8934e589628741ad21bcadca4fa573eb41f",
@@ -7,8 +7,8 @@
    "text": ""
   },
   "cd_jp.gtx.unity3d": {
-   "hash": "e12284681854e6d75d92f95f33cd496346023090",
-   "size": 4489667,
+   "hash": "38f392ea75fc0dd371cdec5c9455e5f4f30d10cc",
+   "size": 4489664,
    "text": "4d61caa9a387a23cc315469081ac97edb5f51284d90abd5771381740b96845e3"
   },
   "card_episode_002chi0703_jp.gtx.unity3d": {
@@ -17,8 +17,8 @@
    "text": ""
   },
   "cm_jp.gtx.unity3d": {
-   "hash": "ca3302d31336616d9d31753359e2ecae26b6559e",
-   "size": 2870236,
+   "hash": "68f8d630f7dc9d988908d6e95b56ecebc8c5acb7",
+   "size": 2870232,
    "text": "1f4cd3171221fd493ed7c9c149dabae201cb0337570faf003b2faf04678b6c42"
   },
   "event_0442_story_001har_jp.gtx.unity3d": {
@@ -102,13 +102,13 @@
    "text": ""
   },
   "st_jp.gtx.unity3d": {
-   "hash": "0c4d0b0191d78c922c8fc8a55397aaba6a9d85ab",
-   "size": 133051,
+   "hash": "955af8c7b18fae299fd9ebc943fe283de5ceef4a",
+   "size": 133047,
    "text": "8db8ccebf0256a8e3a0bc5e4ceccda4c503585f0baf9292ef4b17057a56df4c5"
   },
   "md_jp.gtx.unity3d": {
-   "hash": "181031a764f18c9124b3a96f687687a8ffcf69e3",
-   "size": 13437086,
+   "hash": "84378f4eabb75428983543c53267f5495cbcecdd",
+   "size": 13437201,
    "text": "288ae8783cef768228ad7b7ea47427539a321cbcf80caedf24e7af657697933e"
   },
   "card_blst_043nor0614_jp.gtx.unity3d": {
@@ -117,8 +117,8 @@
    "text": ""
   },
   "mb_jp.gtx.unity3d": {
-   "hash": "f37ca176f0e29e53e21da771fcefad41c41349e8",
-   "size": 3881727,
+   "hash": "a89fa8023739e66c55a9855a9cfabed00063fc49",
+   "size": 3881841,
    "text": "17e18d2f418fcbbf588c6a1169a6e6b7cbf37c202f7a038efecab1eb4aa3ca07"
   },
   "card_blst_001har0674_jp.gtx.unity3d": {
@@ -592,9 +592,9 @@
    "text": ""
   },
   "igp_jp.gtx.unity3d": {
-   "hash": "bc8dd677a1dcf0dec0ffa5fbf70b1c8543dead35",
-   "size": 476517,
-   "text": "14166e059e4fd5fb8a1080914f08b58e19cccacf1f2ae068550ff01b8dc1001d"
+   "hash": "107b232b52476b054b6b8f4ceb06ae8e81556fbd",
+   "size": 476791,
+   "text": "93b1f77a17a17c152dcf62dd72c61ecf6372e0767e89287ba81936490023362f"
   },
   "card_episode_011ami0553_jp.gtx.unity3d": {
    "hash": "da2317a8352cd2a43a454690849fe8494e6a208a",
