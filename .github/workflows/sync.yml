@@ -40,7 +40,7 @@ jobs:
       # 下载和解析由 Roco 完成：固定在一个提交上，Roco 改了接口不会悄悄影响同步；要用新版本时改 ROCO_REF
       - name: Build Roco
         env:
-          ROCO_REF: dade04e1a826309459f9dfb64fc431672170e411
+          ROCO_REF: 0047f9667f87f0da4623a29ee24b535c4a0af491
         run: |
           git clone --filter=blob:none https://github.com/CrackTC/Roco.git "$RUNNER_TEMP/roco-src"
           git -C "$RUNNER_TEMP/roco-src" checkout --detach "$ROCO_REF"

@@ -3,7 +3,7 @@
 
 # 下载和解析由 Roco 完成：固定在一个提交上，Roco 改了接口不会悄悄影响同步；要用新版本时改 ROCO_REF
 FROM mcr.microsoft.com/dotnet/sdk:10.0 AS roco
-ARG ROCO_REF=dade04e1a826309459f9dfb64fc431672170e411
+ARG ROCO_REF=0047f9667f87f0da4623a29ee24b535c4a0af491
 RUN git clone --filter=blob:none https://github.com/CrackTC/Roco.git /src/roco \
  && git -C /src/roco checkout --detach "$ROCO_REF" \
  && dotnet publish /src/roco/Roco/Roco.csproj -c Release -o /opt/roco
