@@ -11,8 +11,10 @@ THEATER TALK PARTY☆ 的对话（`event_unit_talk_<id>.unity3d`）和歌词（`
   key 为 `event_unit_talk_876_005`，即命令在对话里的序号）。
 - 歌词每首歌一个文件（`scrobj_aftspt_lyrics.gtx.csv`），ParaTranz 上已有同名文件就跳过。
 
-定时触发见 [cloudflare-worker/](cloudflare-worker/README.md)，工作流见 `.github/workflows/sync.yml`：
-它先在 `ROCO_REF` 指定的提交上构建 Roco，再运行同步。要换 Roco 版本时改 `ROCO_REF`。
+同步在 Railway 上每小时运行一次（定时任务 `ocor-sync`，UTC 每小时第 1 分钟），做法见 [railway/](railway/)：
+镜像在 `railway/Dockerfile` 的 `ROCO_REF` 指定的提交上构建 Roco，要换 Roco 版本时改 `ROCO_REF`；
+每次运行由 `railway/run.sh` clone 本仓库、运行同步，再把 `state/manifest.json` 提交推送回来。
+要用的变量（`GITHUB_TOKEN`、`PARATRANZ_TOKEN`、`PARATRANZ_PROJECT_ID`，以及临时加参数用的 `SYNC_ARGS`）写在 `run.sh` 开头。
 
 ## 本地运行
 
