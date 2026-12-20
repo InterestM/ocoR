@@ -1,5 +1,5 @@
 {
- "version": 1080130,
+ "version": 1080150,
  "items": {
   "card_episode_011ami0563_jp.gtx.unity3d": {
    "hash": "c04fd8934e589628741ad21bcadca4fa573eb41f",
@@ -7,8 +7,8 @@
    "text": ""
   },
   "cd_jp.gtx.unity3d": {
-   "hash": "1580129fe2523072b31446816232194f775ddef1",
-   "size": 4500099,
+   "hash": "6290ccf575f21bf034342ca665c53d6d5c68bbd4",
+   "size": 4500095,
    "text": "b7a0c4e83e76060c6f983cf60238f743f5bcb51756bfa1e1a21272d9ec1fd974"
   },
   "card_episode_002chi0703_jp.gtx.unity3d": {
@@ -17,9 +17,9 @@
    "text": ""
   },
   "cm_jp.gtx.unity3d": {
-   "hash": "85d7c401e85ace2a5ca3e564487c7b84a96ec7d2",
-   "size": 2871322,
-   "text": "036ceb5edf507e5569f7fccffb1e23bb11c5af9d306acee3d3787021a3488f3a"
+   "hash": "8096162eade9e5e1b697222e169885cca6e6f51b",
+   "size": 2885639,
+   "text": "94adb93b401a6f817802ce27f838b7665250e4b40e0ef435da815e1565bad8f6"
   },
   "event_0442_story_001har_jp.gtx.unity3d": {
    "hash": "5b08743d3d35ce9a24c7235c111745bbf102bb84",
@@ -102,13 +102,13 @@
    "text": ""
   },
   "st_jp.gtx.unity3d": {
-   "hash": "ba2c762fda1fc6cfdfcd4a10009e14d42f534262",
-   "size": 133454,
+   "hash": "310ffb62e0441963fae0192892114898da29053b",
+   "size": 133449,
    "text": "73bef6f840db48814b6c50ac68f7ca45c9bb0a6869a956f97e7e7d0e0051a775"
   },
   "md_jp.gtx.unity3d": {
-   "hash": "0d69870bc44e3d76a81912fa596e6ea150c9b034",
-   "size": 13473420,
+   "hash": "6e4aac17f0be98ac58b5e8faa600dfd8d8f1656c",
+   "size": 13473538,
    "text": "74982a648e24d69d5b216213ed86bd59c9b422a9fcb953756a0528205257048a"
   },
   "card_blst_043nor0614_jp.gtx.unity3d": {
@@ -117,9 +117,9 @@
    "text": ""
   },
   "mb_jp.gtx.unity3d": {
-   "hash": "c3fcedd4d7f4e5f3b98545923e8760f45649ee04",
-   "size": 3888758,
-   "text": "264ca774dd041bef85cfa1db383a84a6206a2d2efe0ed83b084cfda807bc1410"
+   "hash": "4832993668fa6ed35f149c91da36f5cf1ebc270d",
+   "size": 3893385,
+   "text": "eeeed64dafd2302ff5d72aa9badda5a3c8e76e054f5a05684b8554e6999077a5"
   },
   "card_blst_001har0674_jp.gtx.unity3d": {
    "hash": "1055e08e7736c32f7c3fbbfb1488948935b5c1f5",
