@@ -1,5 +1,5 @@
 {
- "version": 1080200,
+ "version": 1080210,
  "items": {
   "card_episode_011ami0563_jp.gtx.unity3d": {
    "hash": "c04fd8934e589628741ad21bcadca4fa573eb41f",
@@ -7,8 +7,8 @@
    "text": ""
   },
   "cd_jp.gtx.unity3d": {
-   "hash": "17bedb41ad1bef0c8c2c9040723bf3b3432f5a12",
-   "size": 4500099,
+   "hash": "dba36106e97d474d956f44080d7bb62fd1ec4577",
+   "size": 4499976,
    "text": "b7a0c4e83e76060c6f983cf60238f743f5bcb51756bfa1e1a21272d9ec1fd974"
   },
   "card_episode_002chi0703_jp.gtx.unity3d": {
@@ -17,8 +17,8 @@
    "text": ""
   },
   "cm_jp.gtx.unity3d": {
-   "hash": "eab332cda61cb5696f57dfe816c0cfa69c5b8c92",
-   "size": 2885691,
+   "hash": "eefad5cfea3d064f7dfaf41e8afb50e5d39ef9cc",
+   "size": 2885641,
    "text": "94adb93b401a6f817802ce27f838b7665250e4b40e0ef435da815e1565bad8f6"
   },
   "event_0442_story_001har_jp.gtx.unity3d": {
@@ -102,14 +102,14 @@
    "text": ""
   },
   "st_jp.gtx.unity3d": {
-   "hash": "dae4f9f2db08033d13169ef33e8f8e6c6dbd4f9e",
-   "size": 133404,
+   "hash": "6ec482834f3645c5f01fab8aad458edb37a319fd",
+   "size": 133451,
    "text": "73bef6f840db48814b6c50ac68f7ca45c9bb0a6869a956f97e7e7d0e0051a775"
   },
   "md_jp.gtx.unity3d": {
-   "hash": "40991d572d2533aa791eb3c8ea511c61a2faaf2d",
-   "size": 13473420,
-   "text": "74982a648e24d69d5b216213ed86bd59c9b422a9fcb953756a0528205257048a"
+   "hash": "27638cdb6e94d05e8b7c0422cf8462c4f137c585",
+   "size": 13476859,
+   "text": "29b61b1638d5fc81d849a60bc8c8ba2240c8c42b04a9da0a88b330e626ba0959"
   },
   "card_blst_043nor0614_jp.gtx.unity3d": {
    "hash": "9d4c9efb377f404a1c33afc8c104cfc72559001b",
@@ -117,8 +117,8 @@
    "text": ""
   },
   "mb_jp.gtx.unity3d": {
-   "hash": "fa905b29729b1c36f9458fe2b5e71307a09812de",
-   "size": 3893388,
+   "hash": "7079e87e26f30b3bd71c95601ada8dbd10c0dab0",
+   "size": 3893387,
    "text": "eeeed64dafd2302ff5d72aa9badda5a3c8e76e054f5a05684b8554e6999077a5"
   },
   "card_blst_001har0674_jp.gtx.unity3d": {
