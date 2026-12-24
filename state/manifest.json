@@ -1,5 +1,5 @@
 {
- "version": 1080270,
+ "version": 1080300,
  "items": {
   "card_episode_011ami0563_jp.gtx.unity3d": {
    "hash": "c04fd8934e589628741ad21bcadca4fa573eb41f",
@@ -7,8 +7,8 @@
    "text": ""
   },
   "cd_jp.gtx.unity3d": {
-   "hash": "53c3ec66f64a82ed1196bf097e5c1f22c3365929",
-   "size": 4500095,
+   "hash": "c67b264e3dc7e36abe17b200a7be463b6e2b6fcf",
+   "size": 4500099,
    "text": "b7a0c4e83e76060c6f983cf60238f743f5bcb51756bfa1e1a21272d9ec1fd974"
   },
   "card_episode_002chi0703_jp.gtx.unity3d": {
@@ -17,9 +17,9 @@
    "text": ""
   },
   "cm_jp.gtx.unity3d": {
-   "hash": "a549c99d54b9c5ade088f11ab14411978a1e8c74",
-   "size": 2885687,
-   "text": "e9f3842cf1a506ba361074c799a903c5f831fad600018c5dd7ee9f621e892e36"
+   "hash": "82190040fe9666909c533b454c34e2c41e6eaf02",
+   "size": 2885642,
+   "text": "76bff89e5eedf88dab224d415dd54ab35bebe2731e0d4ec632e03e9debb6864a"
   },
   "event_0442_story_001har_jp.gtx.unity3d": {
    "hash": "5b08743d3d35ce9a24c7235c111745bbf102bb84",
@@ -102,14 +102,14 @@
    "text": ""
   },
   "st_jp.gtx.unity3d": {
-   "hash": "af498d07e1f243594deb3c42e03e0ba2a50ab73c",
-   "size": 133450,
+   "hash": "5b6c3d4e24582b0a5f1021b1674946ee7fdd3a6e",
+   "size": 133404,
    "text": "73bef6f840db48814b6c50ac68f7ca45c9bb0a6869a956f97e7e7d0e0051a775"
   },
   "md_jp.gtx.unity3d": {
-   "hash": "3a83078d089888b78c80026973e9cd8538c6eb1c",
-   "size": 13478544,
-   "text": "1cf909c560023f5923d5c412f1001683c5e41972ab581caed7f3b4e676b4e92b"
+   "hash": "c9e6c648f5043bd10f638c3003ba74670e7ea62b",
+   "size": 13478982,
+   "text": "78567fda63b2d8dc66d566ffccbf99df5eb02e6d8b6f1647cef0f3292248b491"
   },
   "card_blst_043nor0614_jp.gtx.unity3d": {
    "hash": "9d4c9efb377f404a1c33afc8c104cfc72559001b",
@@ -117,8 +117,8 @@
    "text": ""
   },
   "mb_jp.gtx.unity3d": {
-   "hash": "ecb9f74cb81f62140d79aadb9fe4d4327831b49b",
-   "size": 3895753,
+   "hash": "0a95b83edcc19c249536f46e3a30b3d955555a42",
+   "size": 3895756,
    "text": "a5d26ff11e64e7b03d9ae3a29d8ef1e01b986776d7d95dbd961575227d3e4857"
   },
   "card_blst_001har0674_jp.gtx.unity3d": {
@@ -65050,6 +65050,276 @@
    "hash": "daae1151c94c00b43f1c756cf2e7bf92393dfab5",
    "size": 1576,
    "text": "26348eb026b9020b6d316b6f0df987665d63506c275ad51bec143e94660879b4"
+  },
+  "season_a_2026_001har_500_jp.gtx.unity3d": {
+   "hash": "c02258badf02604b53ff5afb0154e7a2b6b15964",
+   "size": 1701,
+   "text": "358da0cac7b8b3b0ffe7cbfac14695f74799507f76bd8e4bc5d3e4bee349d789"
+  },
+  "season_a_2026_002chi_500_jp.gtx.unity3d": {
+   "hash": "214382098df13083b2f48185826df020845d4bfd",
+   "size": 1697,
+   "text": "ce46b6e37f1eb8ab6c229a2d117ddda78a9285242f9aa54826df41ef0042229c"
+  },
+  "season_a_2026_003mik_500_jp.gtx.unity3d": {
+   "hash": "3a55c7389bcd36400c8fad16b4ffcd92e5c225e5",
+   "size": 1661,
+   "text": "a2ff76a87ee1f8a65fba212a577244bb2ac5a88ee0b675721fc76c2e1ec0c162"
+  },
+  "season_a_2026_004yuk_500_jp.gtx.unity3d": {
+   "hash": "39b26f0e03921190d75a5b7192eb3bbef1266368",
+   "size": 1713,
+   "text": "0021949ff86e29d1ec9f0edfa4c89b2ed27b5bac79198517248f99d67dfef60a"
+  },
+  "season_a_2026_005yay_500_jp.gtx.unity3d": {
+   "hash": "9cb99ab71f8f5e7a1e2e26d2d99bbac35a8ba918",
+   "size": 1685,
+   "text": "97b54ec09139ef31705377c3c6f347d764cf853345cce3d8fff5eecaae1b6167"
+  },
+  "season_a_2026_006mak_500_jp.gtx.unity3d": {
+   "hash": "9cb99ab71f8f5e7a1e2e26d2d99bbac35a8ba918",
+   "size": 1685,
+   "text": "b9f792d327eed7b4fc72d9c4fdf4f26c4003a58a046537ab9131f24256a24c9a"
+  },
+  "season_a_2026_007ior_500_jp.gtx.unity3d": {
+   "hash": "b4f383d8e213ff90282f590810a3a479ccc4efca",
+   "size": 1717,
+   "text": "41650114b1a9292f0840bb3da8d987bf060723f9cbf6250d38ac108c1958f5a4"
+  },
+  "season_a_2026_008tak_500_jp.gtx.unity3d": {
+   "hash": "951570fd452a48458e5c8e39fe1450fd08670419",
+   "size": 1669,
+   "text": "549fe752720e86e79a456b737b4e9c5c7ce587ab1baeb4ed6c19b5465bcb72cf"
+  },
+  "season_a_2026_009rit_500_jp.gtx.unity3d": {
+   "hash": "c02258badf02604b53ff5afb0154e7a2b6b15964",
+   "size": 1701,
+   "text": "438bd042116f25564c560ce0b68745c3bfc972c3be537685d88d3c54b7207563"
+  },
+  "season_a_2026_010azu_500_jp.gtx.unity3d": {
+   "hash": "3a55c7389bcd36400c8fad16b4ffcd92e5c225e5",
+   "size": 1661,
+   "text": "b83926d8fc3cc1676002d41cfc3f871a92cb65ae4dae5302d83ffba949f4cbb7"
+  },
+  "season_a_2026_011ami_500_jp.gtx.unity3d": {
+   "hash": "b4f383d8e213ff90282f590810a3a479ccc4efca",
+   "size": 1717,
+   "text": "59fc070cae72623e4f82b4cae5cb7760f2e97c4d30149c2c2d0e2d66cd76ae63"
+  },
+  "season_a_2026_012mam_500_jp.gtx.unity3d": {
+   "hash": "39b26f0e03921190d75a5b7192eb3bbef1266368",
+   "size": 1713,
+   "text": "6fe04a025e3297824407449cd089b6737fc20ee8b8c1e805e497596fb8b722be"
+  },
+  "season_a_2026_013hib_500_jp.gtx.unity3d": {
+   "hash": "24f0a28e8061dfc83da04f52525df3e25e92bad0",
+   "size": 1685,
+   "text": "bff1cc9dd5cbfd1a7305dc51c814112f4a11db1c4590d7f3721149ccb38b4b73"
+  },
+  "season_a_2026_014mir_500_jp.gtx.unity3d": {
+   "hash": "59de868b50d016cd400a224fc9211f22c7e390e2",
+   "size": 1697,
+   "text": "a5d0cda5d877f9048ec1b869027752de95063f6a3821fac05703d989f11bb965"
+  },
+  "season_a_2026_015siz_500_jp.gtx.unity3d": {
+   "hash": "59de868b50d016cd400a224fc9211f22c7e390e2",
+   "size": 1697,
+   "text": "594da35703b54088a8c212bc2e11bff3ce900f6b95cf6e5ea1c3a6bdac5a1f6f"
+  },
+  "season_a_2026_016tsu_500_jp.gtx.unity3d": {
+   "hash": "59de868b50d016cd400a224fc9211f22c7e390e2",
+   "size": 1697,
+   "text": "3166ff70f1420037241e38ba53563da7adc0c72a80896fafe1b9909f8887c3e7"
+  },
+  "season_a_2026_017kth_500_jp.gtx.unity3d": {
+   "hash": "24f0a28e8061dfc83da04f52525df3e25e92bad0",
+   "size": 1685,
+   "text": "1db0c6b4172553925ba84f5a2f1d346e7d90ea94741b2d55a4959711773f7c92"
+  },
+  "season_a_2026_018ele_500_jp.gtx.unity3d": {
+   "hash": "cf05158f1aefd00836425c11a6d40313500c95aa",
+   "size": 1661,
+   "text": "3d05cd68bdb7f2c8f2e7a37ba0f444ba7e6743211cc7ed0700072f1dfad48de8"
+  },
+  "season_a_2026_019min_500_jp.gtx.unity3d": {
+   "hash": "24f0a28e8061dfc83da04f52525df3e25e92bad0",
+   "size": 1685,
+   "text": "3280f6144b1142a714e4af5d58622fc877477815eb204a1ffa51daeab55c7a37"
+  },
+  "season_a_2026_020meg_500_jp.gtx.unity3d": {
+   "hash": "59de868b50d016cd400a224fc9211f22c7e390e2",
+   "size": 1697,
+   "text": "82d5eaeb16ca8826023831275b2622d1f693ff334fe6662b37b7c2a50ec0dcca"
+  },
+  "season_a_2026_021mat_500_jp.gtx.unity3d": {
+   "hash": "59de868b50d016cd400a224fc9211f22c7e390e2",
+   "size": 1697,
+   "text": "2519d0aafbab8cf7a332a601be56ba1567c813a0fc1ea98b22e2ee5ad32276e5"
+  },
+  "season_a_2026_022ser_500_jp.gtx.unity3d": {
+   "hash": "cc00af20f3e833375abcfbb39f18a0d5c20a0aba",
+   "size": 1681,
+   "text": "b873aebe9c33c0ed79599b21a4062ef7850c8b6cbcb293335cf2e15e9876e185"
+  },
+  "season_a_2026_023aka_500_jp.gtx.unity3d": {
+   "hash": "3b592e0b3a6799b077762ff2bb1cd32cc49fe061",
+   "size": 1701,
+   "text": "9edc26b37ac92e2ff0f537f790eff974ffb8baf00ffbd62a4316798f958a271b"
+  },
+  "season_a_2026_024ann_500_jp.gtx.unity3d": {
+   "hash": "59de868b50d016cd400a224fc9211f22c7e390e2",
+   "size": 1697,
+   "text": "c6071d7d8d09757e0bc6ee4dd66178deddea49a8b5358cfecfb28421e3b51a2d"
+  },
+  "season_a_2026_025roc_500_jp.gtx.unity3d": {
+   "hash": "24f0a28e8061dfc83da04f52525df3e25e92bad0",
+   "size": 1685,
+   "text": "e4ed97d700fe723b0cd1da81d93d63136154011a65f512cfa859cb20ea00858e"
+  },
+  "season_a_2026_026yur_500_jp.gtx.unity3d": {
+   "hash": "3b592e0b3a6799b077762ff2bb1cd32cc49fe061",
+   "size": 1701,
+   "text": "6b4bd273191319d3a95f1185bfeb356bdad3c7eb5efd185e637f2efb30b65a20"
+  },
+  "season_a_2026_027say_500_jp.gtx.unity3d": {
+   "hash": "cf05158f1aefd00836425c11a6d40313500c95aa",
+   "size": 1661,
+   "text": "57f1e840dafbc3b0f0493faf4535755db8adba42a5ac0ca14101caaddb3fc5df"
+  },
+  "season_a_2026_028ari_500_jp.gtx.unity3d": {
+   "hash": "354daf12c59035feade4a6bdaf7771e0db5fd159",
+   "size": 1717,
+   "text": "0ca46fadb2ece8773c63a2d658545a1154d2f0c735c7b1852280cbccaf9be56e"
+  },
+  "season_a_2026_029umi_500_jp.gtx.unity3d": {
+   "hash": "1517478961db29fc3de79589a9fcb1f1870ab43c",
+   "size": 1669,
+   "text": "3264cfa1b4f3e04892631f321f47f8c0fdfbfb57422f359ba787250fe4bdf8c9"
+  },
+  "season_a_2026_030iku_500_jp.gtx.unity3d": {
+   "hash": "24f0a28e8061dfc83da04f52525df3e25e92bad0",
+   "size": 1685,
+   "text": "2eed9807079eb888c096d9965f329341e6097c4c062a3c31a67ea8b2650a5fe3"
+  },
+  "season_a_2026_031tom_500_jp.gtx.unity3d": {
+   "hash": "3b592e0b3a6799b077762ff2bb1cd32cc49fe061",
+   "size": 1701,
+   "text": "08cb294935055b9f0e730fc58039411bc95ab8b72dde35457fa7a3f199fa49bd"
+  },
+  "season_a_2026_032emi_500_jp.gtx.unity3d": {
+   "hash": "ae4da83ca7ae093e410eebe1376537dfe4a1b59a",
+   "size": 1712,
+   "text": "48565fa0b67b86b8dcaa9c239c672e8fcc8996220793c55b75a6a69dc79c61f7"
+  },
+  "season_a_2026_033sih_500_jp.gtx.unity3d": {
+   "hash": "3b592e0b3a6799b077762ff2bb1cd32cc49fe061",
+   "size": 1701,
+   "text": "5406cf0603593061267921cb0ce0893f4e48a84391abb5ec5bf65151b8105c63"
+  },
+  "season_a_2026_034ayu_500_jp.gtx.unity3d": {
+   "hash": "53d8977868a85b3879b3428691cb6e1223a88fc0",
+   "size": 1652,
+   "text": "ce94a2663c3014931189bb47b59d9a555ac0f4424fca5c23d545160262e1a26f"
+  },
+  "season_a_2026_035hin_500_jp.gtx.unity3d": {
+   "hash": "149308809594529ca30a20e8f4783c084554138b",
+   "size": 1729,
+   "text": "c5aa34b63ce0bd48a041c734b0f8bafb3eb380cb04693c65827aad5f96eaec03"
+  },
+  "season_a_2026_036kan_500_jp.gtx.unity3d": {
+   "hash": "d050e57ebd14814bee0ad8874178174a3496be71",
+   "size": 1696,
+   "text": "b23fbf831d739374553e3f041fa5bdc4d1c58b4941c099a8ce06d9bc90559c08"
+  },
+  "season_a_2026_037nao_500_jp.gtx.unity3d": {
+   "hash": "24f0a28e8061dfc83da04f52525df3e25e92bad0",
+   "size": 1685,
+   "text": "834265055a069c2874638fd8d8b119683789c8a76e1ba231519accc8b50664d0"
+  },
+  "season_a_2026_038chz_500_jp.gtx.unity3d": {
+   "hash": "d56c7c01306a5064774c534261b634bf3f0f4f06",
+   "size": 1713,
+   "text": "3b932e75bb0b346c0c296b5f82b6bc8d45faa1f3048437c9cfeb989614605a8e"
+  },
+  "season_a_2026_039kon_500_jp.gtx.unity3d": {
+   "hash": "d56c7c01306a5064774c534261b634bf3f0f4f06",
+   "size": 1713,
+   "text": "241a3fc6c9ea7a61d1979890e15a4d9c826ed4253a6df87b4ab08f7510b5b963"
+  },
+  "season_a_2026_040tam_500_jp.gtx.unity3d": {
+   "hash": "08c76218b4243e21d76bceb07962c5c1aecc08ca",
+   "size": 1745,
+   "text": "693a010169cd69b6d7e0239ebbb7a90ece5b70ca607a9836a77641e1965d5462"
+  },
+  "season_a_2026_041fuk_500_jp.gtx.unity3d": {
+   "hash": "cc00af20f3e833375abcfbb39f18a0d5c20a0aba",
+   "size": 1681,
+   "text": "3d11b3a8664eaf5b731dfdc9365d8d80f451244edd4996600e81dd2d4c190add"
+  },
+  "season_a_2026_042miy_500_jp.gtx.unity3d": {
+   "hash": "59de868b50d016cd400a224fc9211f22c7e390e2",
+   "size": 1697,
+   "text": "c6bfec5f59c2465f7244ca7392c67e5001c324a1d94d920ee0382e5b6aa6ada2"
+  },
+  "season_a_2026_043nor_500_jp.gtx.unity3d": {
+   "hash": "26a3f8b2010d7ff85ccbfee14857315c0defd180",
+   "size": 1684,
+   "text": "a7218571fa499f031c9890b4a3de81a216ae725fa3e13f0bd532657fdafb95b6"
+  },
+  "season_a_2026_044miz_500_jp.gtx.unity3d": {
+   "hash": "26a3f8b2010d7ff85ccbfee14857315c0defd180",
+   "size": 1684,
+   "text": "d0ec7f68dfd7ef4dc79d858c0d4582b0eb3b338ae43ca9c6d9c94b767a44b8a0"
+  },
+  "season_a_2026_045kar_500_jp.gtx.unity3d": {
+   "hash": "740bffe77707beab7d1b35d95a1e6797a282da53",
+   "size": 1660,
+   "text": "f549b3633ce313e165dc34d0e5359a9a18f306f5bee52b4d79c3378e4616a6b0"
+  },
+  "season_a_2026_046rio_500_jp.gtx.unity3d": {
+   "hash": "26a3f8b2010d7ff85ccbfee14857315c0defd180",
+   "size": 1684,
+   "text": "ad8fbae6a43eccfc905c25aa23f8c001d72c110dc0029b70b60ec2e55b032fed"
+  },
+  "season_a_2026_047sub_500_jp.gtx.unity3d": {
+   "hash": "e6dbdd36de8b08acb386532131e7808b5da715fb",
+   "size": 1700,
+   "text": "8096223aebae6a15a9d57f7d70350c43c111f2fce66b43d4adf35926841fec88"
+  },
+  "season_a_2026_048rei_500_jp.gtx.unity3d": {
+   "hash": "59de868b50d016cd400a224fc9211f22c7e390e2",
+   "size": 1697,
+   "text": "bce3863d207d11c508611e34c51c844d0c659e63a7f91170d4e5fd7329638075"
+  },
+  "season_a_2026_049mom_500_jp.gtx.unity3d": {
+   "hash": "e6dbdd36de8b08acb386532131e7808b5da715fb",
+   "size": 1700,
+   "text": "ab48ae4b1a08df59ef5dde19f71ec9e8466a2d0365febff775799de7e1b51dd8"
+  },
+  "season_a_2026_050jul_500_jp.gtx.unity3d": {
+   "hash": "59de868b50d016cd400a224fc9211f22c7e390e2",
+   "size": 1697,
+   "text": "0f774200776aa9c27fdedb60e5ea6b4b9b76e8d0b3eb182c6fab36858f239302"
+  },
+  "season_a_2026_051tmg_500_jp.gtx.unity3d": {
+   "hash": "59de868b50d016cd400a224fc9211f22c7e390e2",
+   "size": 1697,
+   "text": "3532a4e50c47610f89a20b3528bbb57b13f52b58df4fa297750203b045ecf4ae"
+  },
+  "season_a_2026_052kao_500_jp.gtx.unity3d": {
+   "hash": "59de868b50d016cd400a224fc9211f22c7e390e2",
+   "size": 1697,
+   "text": "1e57e788b6e96c0d340317b4e6d94e07a32133bddb97636c94a7406d7ea7df41"
+  },
+  "season_a_2026_201xxx_500_jp.gtx.unity3d": {
+   "hash": "cf05158f1aefd00836425c11a6d40313500c95aa",
+   "size": 1661,
+   "text": "dd9a02c15c271426aee19e393dd5a99338b746e57861e63877caf895250b4049"
+  },
+  "season_a_2026_202xxx_500_jp.gtx.unity3d": {
+   "hash": "2452d4dac53c0eda78844d15618a25d5ee5e3461",
+   "size": 1728,
+   "text": "eccb8c81f4238916f0a62ee1e71cada56f515ab4768e3d457a105b2754cd8797"
   }
  }
 }
